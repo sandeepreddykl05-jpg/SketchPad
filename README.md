@@ -55,8 +55,8 @@ Intersections               Json, SketchIO (save/load)
 Requires CMake >= 3.16, a C++17 compiler, and Qt 6 (or Qt 5.15) for the GUI.
 
 ```bash
-# SketchCore is expected next to this folder (../SketchCore); otherwise CMake fetches it from
-# GitHub -- edit the URL in CMakeLists.txt first.
+# SketchCore is used from ../SketchCore if present; otherwise CMake downloads it
+# from https://github.com/sandeepreddykl05-jpg/SketchCore automatically.
 cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
 cmake --build build --parallel
 ctest --test-dir build --output-on-failure
