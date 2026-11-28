@@ -23,7 +23,7 @@ if(NOT TARGET sketchcore)
   else()
     include(FetchContent)
     FetchContent_Declare(sketchcore
-      GIT_REPOSITORY https://github.com/YOUR_USERNAME/SketchCore.git  # <-- edit me
+      GIT_REPOSITORY https://github.com/sandeepreddykl05-jpg/SketchCore.git  # <-- edit me
       GIT_TAG main)
     FetchContent_MakeAvailable(sketchcore)
   endif()
