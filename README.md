@@ -62,17 +62,16 @@ cmake --build build --parallel
 ctest --test-dir build --output-on-failure
 ./build/sketchpad
 ```
+Headless build (library + tests only): `-DSKETCHPAD_BUILD_APP=OFF`.
+Memory checking: `-DSKETCHPAD_ENABLE_ASAN=ON`.
+
+
 ## Screenshot
 
 I showed this tool to my younger sister and she was very excited and this is what she did...
 
 <img width="1920" height="1140" alt="Screenshot 2026-11-29 002617" src="https://github.com/user-attachments/assets/69bbf977-0763-4a99-bbe3-6b2a32f2b243" />
 
-
-
-
-Headless build (library + tests only): `-DSKETCHPAD_BUILD_APP=OFF`.
-Memory checking: `-DSKETCHPAD_ENABLE_ASAN=ON`.
 
 ## Possible extensions
 
