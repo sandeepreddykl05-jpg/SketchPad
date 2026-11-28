@@ -1,7 +1,7 @@
 # SketchPad
 
 A desktop 2D sketching app (Qt, C++17) built on top of the
-[SketchCore](../SketchCore) geometry library.
+[SketchCore](https://github.com/sandeepreddykl05-jpg/SketchCore) geometry library.
 
 ## Features
 
